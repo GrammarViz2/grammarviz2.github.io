@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://grammarviz2.github.io/grammarviz2_site/sitemap.xml
